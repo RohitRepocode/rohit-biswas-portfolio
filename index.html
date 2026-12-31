@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rohit Biswas — Software Developer specializing in Java, Spring Boot, microservices, secure REST APIs and PostgreSQL.">
+  <meta name="theme-color" content="#0b1220">
+  <title>Rohit Biswas | Software Developer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Rohit Biswas home"><span>RB</span><b>Rohit Biswas</b></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> SOFTWARE DEVELOPER · JAVA BACKEND</p>
+        <h1>Building reliable<br><em>backend systems</em><br>that scale.</h1>
+        <p class="hero-lead">I'm Rohit Biswas, a software developer focused on Java, Spring Boot, microservices, secure REST APIs and PostgreSQL.</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">Explore my work <span>↗</span></a><a class="button secondary" href="mailto:brohit811@gmail.com">Get in touch</a></div>
+        <div class="hero-meta"><span>~4 years of experience</span><i></i><span>New Delhi, India</span></div>
+      </div>
+      <div class="hero-art" aria-label="Backend engineering illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-card">
+          <div class="code-top"><span></span><span></span><span></span><small>secure-api.java</small></div>
+          <pre><code><b>@RestController</b>
+<b>@RequestMapping</b>(<q>"/api/v1"</q>)
+<b>public class</b> CandidateController {
+
+  <b>private final</b> CandidateService service;
+
+  <b>@GetMapping</b>(<q>"/candidates"</q>)
+  <b>public</b> ResponseEntity&lt;?&gt; findAll() {
+    <b>return</b> ResponseEntity.ok(
+      service.findAll()
+    );
+  }
+}</code></pre>
+          <div class="code-foot"><span class="pulse"></span> API · AUTHENTICATED · READY</div>
+        </div>
+        <div class="float-chip chip-a">☕ Java</div><div class="float-chip chip-b">⌘ Spring Boot</div><div class="float-chip chip-c">◈ PostgreSQL</div>
+      </div>
+    </section>
+
+    <section class="metrics wrap" aria-label="Career highlights">
+      <div><strong>20<span>+</span></strong><small>Production APIs delivered</small></div>
+      <div><strong>10k<span>+</span></strong><small>Active users served</small></div>
+      <div><strong>35<span>%</span></strong><small>Query response improvement</small></div>
+      <div><strong>40<span>%</span></strong><small>Less manual reporting effort</small></div>
+    </section>
+
+    <section class="section wrap" id="about">
+      <div class="section-kicker">01 / ABOUT</div>
+      <div class="section-content about-grid">
+        <h2>Backend engineering<br>with <em>real-world impact.</em></h2>
+        <div><p class="large-copy">I have approximately four years of professional experience building data-intensive backend services and APIs for web and mobile applications.</p><p>At the National Informatics Centre (NIC), I worked on government-scale platforms supporting candidate registration, training workflows, reporting and mobile integrations. My work has covered API development, access control, database optimization and delivery across the software development lifecycle.</p><p class="muted">I value clean code, practical problem-solving, secure-by-design development and systems that are maintainable after release.</p></div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="wrap">
+        <div class="section-kicker">02 / TECHNICAL TOOLKIT</div>
+        <div class="section-heading"><h2>Tools I work <em>with.</em></h2><p>Core technologies and practices from my backend development experience.</p></div>
+        <div class="skill-grid">
+          <article class="skill-card"><div class="skill-icon">01</div><h3>Backend & Java</h3><p>Java · Spring Boot · Spring MVC · Spring Framework · Spring Data JPA · Hibernate</p></article>
+          <article class="skill-card"><div class="skill-icon">02</div><h3>API & Architecture</h3><p>REST API design · Microservices · OOP · Factory · Singleton · Builder · Repository</p></article>
+          <article class="skill-card"><div class="skill-icon">03</div><h3>Security</h3><p>Spring Security · Role-based access control · Authentication · Input validation</p></article>
+          <article class="skill-card"><div class="skill-icon">04</div><h3>Databases</h3><p>PostgreSQL · MySQL · Schema design · Indexing · Query optimization · SQL</p></article>
+          <article class="skill-card"><div class="skill-icon">05</div><h3>Engineering</h3><p>Git · GitHub · Maven · Postman · Swagger/OpenAPI · JUnit · TDD · Agile/Scrum</p></article>
+          <article class="skill-card"><div class="skill-icon">06</div><h3>Additional exposure</h3><p>JMS · Event-driven design · Spring Cloud · Spring Batch · AWS EC2 · AWS RDS</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="experience">
+      <div class="section-kicker">03 / EXPERIENCE</div>
+      <div class="section-heading"><h2>Where I've <em>contributed.</em></h2></div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-date">FEB 2022 — OCT 2025</div><div class="timeline-body"><h3>Software Developer <span>· National Informatics Centre (NIC)</span></h3><p class="muted">Government of India</p><ul><li>Designed and delivered 20+ production REST APIs using Spring Boot and microservices for web dashboards and mobile applications.</li><li>Built candidate registration, training management and MIS/compliance reporting modules.</li><li>Optimized PostgreSQL queries, indexes and schema design, improving average query response time by 35% in reporting modules.</li><li>Implemented Spring Security RBAC and input validation to protect sensitive data across API layers.</li><li>Worked across API contracts, persistence, mobile-facing integrations, code reviews and Agile delivery.</li></ul></div></article>
+        <article class="timeline-item"><div class="timeline-date">OCT 2021 — JAN 2022</div><div class="timeline-body"><h3>Developer Trainee <span>· Sreezna Pvt. Limited</span></h3><ul><li>Developed REST APIs and supported backend integration using Java and Spring Boot.</li><li>Built practical experience across SDLC, debugging and code optimization with senior developer mentorship.</li></ul></div></article>
+      </div>
+    </section>
+
+    <section class="section project-section" id="projects">
+      <div class="wrap">
+        <div class="section-kicker">04 / SELECTED PROJECTS</div>
+        <div class="section-heading"><h2>Systems built for <em>purpose.</em></h2><p>Selected work described at a high level. Details are intentionally generalized to respect project confidentiality.</p></div>
+        <div class="project-grid">
+          <article class="project-card featured"><div class="project-top"><span>01 / SKILL DEVELOPMENT</span><span class="project-mark">↗</span></div><h3>DDU-GKY & RSETI</h3><p>Skill Development Management System</p><ul><li>Candidate registration and training workflows</li><li>PRN generation for unique candidate identification</li><li>MIS and compliance reporting APIs</li></ul><div class="tags"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>REST APIs</span></div></article>
+          <article class="project-card"><div class="project-top"><span>02 / NATIONAL PLATFORM</span><span class="project-mark">↗</span></div><h3>DAY-NRLM</h3><p>National Rural Livelihoods Mission Platform</p><ul><li>User operations and reporting APIs</li><li>Normalized schemas and data workflows</li><li>Eligibility, disbursement tracking and audit trails</li></ul><div class="tags"><span>Microservices</span><span>SQL</span><span>Backend</span></div></article>
+          <article class="project-card"><div class="project-top"><span>03 / MOBILE BACKEND</span><span class="project-mark">↗</span></div><h3>Kaushal Panjee</h3><p>DDU-GKY Mobile Application Backend</p><ul><li>Candidate skill registration and training APIs</li><li>Secure login, validation and persistence</li><li>Android integration through Retrofit</li></ul><div class="tags"><span>Spring Boot</span><span>Android</span><span>Retrofit</span></div></article>
+          <article class="project-card"><div class="project-top"><span>04 / SHG MANAGEMENT</span><span class="project-mark">↗</span></div><h3>Saksham (NRLM)</h3><p>SHG Management & Financial Literacy</p><ul><li>Authentication, RBAC and validated endpoints</li><li>Android app for financial literacy milestones</li><li>REST API integration</li></ul><div class="tags"><span>Spring Security</span><span>RBAC</span><span>REST</span></div></article>
+          <article class="project-card compact"><div class="project-top"><span>05 / MARKETPLACE</span><span class="project-mark">↗</span></div><h3>SARAS MELA (NRLM)</h3><p>Rural Livelihoods Marketplace</p><p>Android-compatible APIs for product inventory and reporting integrations.</p><div class="tags"><span>Java</span><span>API Integration</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="education">
+      <div class="section-kicker">05 / EDUCATION</div>
+      <div class="education-grid">
+        <div><h3>PGDM, Modern Project Management</h3><p>Maharashtra Institute of Technology, Pune</p><span class="muted">Pursuing · Expected September 2027</span></div>
+        <div><h3>B.Tech, Computer Science and Engineering</h3><p>Dr. A.P.J. Abdul Kalam Technical University, Lucknow</p><span class="muted">2019</span></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="wrap contact-inner"><div class="section-kicker">06 / CONTACT</div><h2>Let's build something<br><em>meaningful.</em></h2><p>Open to discussing software development opportunities and backend engineering challenges.</p><a class="button primary" href="mailto:brohit811@gmail.com">brohit811@gmail.com <span>↗</span></a><p class="contact-note">New Delhi, India · Java / Spring Boot / Backend Development</p></div></section>
+  </main>
+  <footer class="footer wrap"><a class="brand" href="#home"><span>RB</span><b>Rohit Biswas</b></a><small>© <span id="year"></span> Rohit Biswas. Built with care.</small><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
